@@ -1,0 +1,18 @@
+---
+- name: Sample Playbook run on Localhost
+  hosts: localhost
+  connection: local
+
+  tasks:
+  - name: Say Hello
+    debug:
+      msg: "This is first Hello from Ansible"
+
+  - name: Another Hello
+    debug:
+      msg: "Sample Another Message"
+
+  - name: Create Sample File
+    copy:
+      dest: <file_path>
+      content: "This file was created by Ansible"
